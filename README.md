@@ -20,4 +20,4 @@ I build **security software**: endpoint data protection, threat intelligence pip
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/fernandotobalopez/) · [fet0b@proton.me](mailto:fet0b@proton.me)
+[LinkedIn](https://www.linkedin.com/in/fernandotobalopez/)
